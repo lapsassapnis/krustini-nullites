@@ -1,0 +1,36 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background-color: #f3e8ff;
+}
+
+h1 {
+    color: #7e57c2;
+}
+
+#game {
+    width: 312px;
+    margin: 20px auto;
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    border: 2px solid #7e57c2;
+    box-sizing: border-box;
+    display: inline-block;
+    font-size: 60px;
+    line-height: 100px;
+    vertical-align: top;
+    cursor: pointer;
+    background-color: white;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #d1b3ff;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+}
